@@ -1,0 +1,8 @@
+{
+  "name": "Townstarcourier Services",
+  "description": "Enterprise-level logistics platform for Zambia with AI analytics, live GPS tracking, fleet management, multi-role dashboards (Admin, Driver, Customer), and multi-language support (English, Bemba, Nyanja).",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

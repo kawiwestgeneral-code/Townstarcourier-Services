@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Playfair+Display:ital,wght@1,400;1,700&display=swap');
+
+:root {
+  /* Primary Brand Colors */
+  --color-primary: #0B3033;       /* Deep Slate Teal - Headers, Nav, Footer */
+  --color-accent: #F26D0E;        /* Logistics Orange - Primary CTAs & Icons */
+  --color-accent-hover: #D35906;  /* Burnt Tangerine - Button Hover States */
+
+  /* Backgrounds & Surfaces */
+  --color-bg-main: #FFFFFF;       /* Pure Crisp White - Main Canvas */
+  --color-bg-surface: #EEF4F5;    /* Ice Teal Mist - Cards & Sections */
+
+  /* Typography & Borders */
+  --color-text-body: #1F292B;     /* Charcoal Ink - Body Copy */
+  --color-text-muted: #5A6B6E;    /* Muted Slate - Captions & Subtitles */
+  --color-border: #D5E0E2;        /* Soft Teal Gray - Dividers & Inputs */
+}
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-platinum-blue: #0B3033;
+  --color-platinum-gold: #5A6B6E;
+  --color-platinum-sky: #EEF4F5;
+
+  --shadow-apple: 0 4px 6px -1px rgba(11, 48, 51, 0.06), 0 2px 4px -1px rgba(11, 48, 51, 0.03);
+  --shadow-apple-hover: 0 20px 25px -5px rgba(11, 48, 51, 0.12), 0 10px 10px -5px rgba(11, 48, 51, 0.05);
+  
+  --radius-apple: 1.25rem;
+  --radius-apple-sm: 0.75rem;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-[var(--color-bg-main)] text-[var(--color-text-body)] antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply backdrop-blur-xl bg-white/80 border border-[#D5E0E2]/40;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
